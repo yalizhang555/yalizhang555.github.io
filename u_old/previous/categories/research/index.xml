@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>research on Bowen Lei</title>
+    <link>https://stevenboys.github.io/categories/research/</link>
+    <description>Recent content in research on Bowen Lei</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 02 Oct 2016 22:55:05 -0400</lastBuildDate><atom:link href="https://stevenboys.github.io/categories/research/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Research</title>
+      <link>https://stevenboys.github.io/research/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/research/</guid>
+      <description>Research Interests  Efficient Deep Learning: Sparse Training, Pruning, Data Distillation, Few-shot Learning Reliable Deep Learning: Confidence Calibration, Robustness, Out-of-distribution Detection Domain: Computater Vision, Natural Language Processing, Recommendation Systems Scientific Applications: Material Science, Physics, Epidemiology, Biology  Publication  Bowen Lei, Tanner Quinn Kirk, Anirban Bhattacharya, Debdeep Pati, Xiaoning Qian, Raymundo Arroyave, Bani K. Mallick. &amp;ldquo;Bayesian Optimization with Adaptive Surrogate Models for Automated Experimental Design&amp;rdquo;, npj Comput Mater - Nature 7, 194 (2021).</description>
+    </item>
+    
+  </channel>
+</rss>

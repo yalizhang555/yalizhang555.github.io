@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>working on Bowen Lei</title>
+    <link>https://stevenboys.github.io/tags/working/</link>
+    <description>Recent content in working on Bowen Lei</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 02 Oct 2016 22:55:05 -0400</lastBuildDate><atom:link href="https://stevenboys.github.io/tags/working/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Working</title>
+      <link>https://stevenboys.github.io/working/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/working/</guid>
+      <description>Machine Learning Researcher Intern (May 2022 &amp;ndash; Aug 2022)
+ Videa engineering team in Apple. Researched on image quality improvement and image denoising.    Research Intern (May 2021 &amp;ndash; July 2021)
+ Search team in JD.COM American. Researched on cold start problems in recommendation system using cross-domain and group information.    Graduate Research/Teaching Assistant (Aug 2019 &amp;ndash; Present)
+ Department of Statistics, Texas A&amp;amp;M University.</description>
+    </item>
+    
+  </channel>
+</rss>

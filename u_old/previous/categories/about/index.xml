@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>about on Bowen Lei</title>
+    <link>https://stevenboys.github.io/categories/about/</link>
+    <description>Recent content in about on Bowen Lei</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 02 Oct 2016 22:55:05 -0400</lastBuildDate><atom:link href="https://stevenboys.github.io/categories/about/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://stevenboys.github.io/about/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/about/</guid>
+      <description>Bowen Lei is a Ph.D. candidate in the Department of Statistics at Texas A&amp;amp;M University and honored to be advised by Bani K. Mallick. Before joining Texas A&amp;amp;M, he obtained a bachelor&amp;rsquo;s degree in Statistics at Renmin University of China and also minored in Mathematics and Economic Statistics. His research focuses on efficient and reliable deep learning and Bayesian statistics, as well as their scientific and engineering applications in problems arising from computer vision, natural language processing, recommendation system, material science, physics, etc.</description>
+    </item>
+    
+  </channel>
+</rss>

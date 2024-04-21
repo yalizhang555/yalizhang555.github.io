@@ -1,25 +1,543 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset=“utf-8”>
-        <title> Yali Zhang </title>
-    </head>
-    <body>
-        <table>
-        <tr>
-            <td>  <a href="https://stat.tamu.edu"> Statistics Department at TAMU </a> </td>
-            <td>  <img width=250 src="yaliPic.jpg"/>  </td>
-        </tr>
-        <tr>
-            <td>   <ul>             
-                        <li>  Got bachelor's degree in QLU </li>
-                   </ul>
-                   <ul>             
-                    <li>  Master student in Biological and Agricultural Engineering </li>
-               </ul>
+
+<!DOCTYPE HTML>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <!-- Hi, Jon Here. Please DELETE the two <script> tags below if you use this HTML, otherwise my analytics will track your page -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-7580334-2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-7580334-2');
+  </script>
+  <style>
+    .navA{
+      display: inline-block;
+      margin-right: 13px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #000;
+      text-decoration: none;
+      padding: 5px ;
+      border: #000 1px solid;
+    }
+    .navA:hover{
+      color: #fff;
+      background-color: #000;
+    }
+  </style>
+
+  <title>Bowen Lei</title>
+
+  <meta name="author" content="Jon Barron">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="icon" type="image/png" href="images/seal_icon.png">
+</head>
+
+<style>
+  .listbox{
+      position: static;
+      overflow-y: scroll;
+      height: 200px;
+      color: black;
+      background-color: #EAF4F7;
+  /*     border: 2px solid black; */
+  /*     padding: 20px 50px 0px 30px; */
+  /*     font-size: 15px; */
+      }
+</style>
+
+
+<body>
+  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <tr style="padding:0px">
+      <td style="padding:0px">
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr style="padding:0px">
+            <td style="padding:2.5%;width:63%;vertical-align:middle">
+              <p style="text-align:center">
+                <name>Bowen Lei</name>
+              </p>
+              <p>Hello! I am a Ph.D. candidate in the <a href="https://stat.tamu.edu/">Department of Statistics at Texas A&M University</a> and honored to be advised by <a href="https://web.stat.tamu.edu/~bmallick/">Bani K. Mallick</a>. Before joining Texas A&M University, I obtained a bachelor’s degree in <a href="http://stat.ruc.edu.cn/">Statistics at Renmin University of China</a> and also minored in Mathematics and Economic Statistics.
+              </p>
+              <p>
+              In summer 2022, I was a machine learnining researcher intern at Apple Video Engineering team working with Andrew Bai and Fang-Yu Lin, exploring image quality assessment & improvement and designing image denoising pipeline. In summer 2021, I was a research intern at JD.COM American Search team working with Yun Xiao and Xi Xiong, studying cold start problems in recommendation system. I also spent a wonderful spring (2019) as Algorithm Engineer Intern working with Taiyun Wei at Percent, researching on attention architecture in machine translation and natural language processing.
+              </p>
+              <p>
+                Other than my work, I am a big fan of basketball. I love Los Angeles Lakers and Golden State Warriors. I also like soccer and love Real Madrid CF and Manchester United F.C.
+                In addition, I also enjoy workout and climbing.
+              </p>
+              <p style="text-align:center">
+                <a href="mailto:bowenlei@stat.tamu.edu">Email</a> &nbsp/&nbsp
+                <a href="data/BowenLei-CV.pdf">CV</a> &nbsp/&nbsp
+                <a href="https://scholar.google.com/citations?user=xF9ZTgYAAAAJ&hl=en">Google Scholar</a> &nbsp/&nbsp
+                <a href="https://github.com/StevenBoys">Github</a> &nbsp/&nbsp
+                <a href="https://www.linkedin.com/in/bowen-lei-9ba238192/">LinkedIn</a>
+              </p>
             </td>
-            <td>   </td>
-            </tr>
+            <td style="padding:2.5%;width:40%;max-width:40%">
+              <a href="images/BowenLei.png"><img style="width:83%;max-width:100%" alt="profile photo" src="images/BowenLei_circle.png" class="hoverZoomLink"></a>
+            </td>
+          </tr>
+        </tbody></table>
+
+        <div class="navbar" style="padding-left: 18px;">
+          <a href="#Experiences" class="navA">Experiences</a>
+          <a href="#Publications" class="navA">Publications</a>
+          <a href="#Submitted" class="navA">Submitted</a>
+          <a href="#Teaching" class="navA">Teaching</a>
+          <a href="#Services" class="navA">Services</a>
+          <a href="#Talks" class="navA">Talks</a>
+          <a href="#Honors" class="navA">Awards</a>
+          <a href="#Misc" class="navA">Misc</a>
+          <!-- <a href="#Extracurricular" class="navA">Extracurricular Activities</a> -->
+        </div>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>-->
+          <tr>
+            <td width="100%" valign="middle">
+              <!-- <td style="padding:20px;width:100%;vertical-align:middle">--> 
+              <heading id="Research"><b>Research</b></heading>
+              <p>
+                I am interested in <strong>safe & efficient </strong> large generative model and <strong>probabilistic</strong> machine learning. My current research is investigating how to improve the safety & efficiency of <strong>Generative AI</strong> (Diffusion Models, ChatGPT, GPT-X) Systems to achieve Pareto optimality between computing resources, decision safety, and model performance for both <strong>general & personalized</strong> AI. 
+              </p>
+              <ul>
+              <li><p>
+                <strong>Large Generative Model</strong>: Image Editing, Augmented Language Model, and Intelligent Agent Autonomy
+              </p>
+
+              <li><p>
+                <strong>Safe Deep Learning</strong>: Alignment, Uncertainty Quantification, Robust Generalization, Adaptation
+              </p>
+
+              <li><p>
+                <strong>Efficient Training & Inference</strong>: Sparse Training, Pruning, Data Distillation, Algorithm-hardware Co-design
+              </p>
+
+              <li><p>
+                Domains: Computer Vision, Natural Language Processing, Recommendation Systems, Sciences
+              </p>
+
+              </ul>
+            </td>
+          </tr>
+
+          
+
+          <tr>
+            <td style="padding:2.5%;width:100%;vertical-align:middle">
+              <h2>News</h2>
+              <p></p>
+              <div class="listbox">
+                <ul>               
+                  <li>08/2023: Invited to serve as a PC member for <a href="https://aaai.org/aaai-conference/">AAAI'24</a>.</li>     
+                  <li>07/2023: One paper about <strong>Reliable Data Distillation</strong> was accepted to <a href="https://iccv2023.thecvf.com/">ICCV'23</a>!</li>  
+                  <li>06/2023: Feel free to check out our latest work on Augmented LLM <a href="https://arxiv.org/pdf/2305.18323.pdf"><b><font color="black">ReWOO</font></b></a> <a href="https://github.com/billxbf/ReWOO">(GitHub)</a>!</li>  
+                  <li>05/2023: One paper about <strong>Reliable Rare Category Analysis on Graphs</strong> was accepted to <a href="https://kdd.org/kdd2023/">KDD'23</a>!</li>  
+                  <li>05/2023: Happy to join <a href="https://www.apple.com/careers/us/machine-learning-and-ai.html"><b><font color="black">Video Engineering team at Apple</font></b></a> as a machine learning researcher intern.</li>
+                  <li>04/2023: Invited to give a talk at Machine Learning and Natural Language Processing Community Colloquium.</li>
+                  <li>04/2023: Invited to give a talk at Capital of Statistics Cloud Lecture.</li>
+                  <li>03/2023: Two papers about <a href="https://arxiv.org/pdf/2211.16667.pdf"><b><font color="black">Dynamic Training</font></b></a> was accepted to <a href="https://www.dac.com/">DAC'23</a>!</li>    
+                  <li>03/2023: Invited to serve as a reviewer for <a href="https://jds-online.org/journal/JDS">Journal of Data Science</a>.</li>              
+                  <li>02/2023: One paper about <a href="https://arxiv.org/pdf/2212.06152.pdf"><b><font color="black">Accelerate Data Distillation</font></b></a> was accepted to <a href="https://cvpr2023.thecvf.com/">CVPR'23 (highlight, top 10%)</a>!</li>
+                  <li>01/2023: One paper about <a href="https://openreview.net/forum?id=KdwnGErdT6"><b><font color="black">Calibrated Rigged Lottery</font></b></a> was accepted to <a href="https://iclr.cc/">ICLR'23</a>!</li>
+                  <li>01/2023: One paper about <strong>Efficient Informed Proposals for Discrete Distributions</strong> was accepted to <a href="https://aistats.org/aistats2023/">AISTATS'23</a>!</li>
+                  <li>01/2023: One paper about <strong>Spiking Neural Network Training Acceleration</strong> was accepted to <a href="https://ncsu-dk-lab.github.io/workshops/dcaa@2023/">DCAA'23</a>!</li>
+                  <li>01/2023: Invited to serve as a reviewer for the DL-Hardware Co-Design for AI Acceleration at <a href="https://ncsu-dk-lab.github.io/workshops/dcaa@2023/">AAAI'23</a>.</li>
+                  <li>11/2022: Invited to give a talk at CSC 791&591: Advanced Topics in Efficient Deep Learning in NC State University.</li>
+                  <li>10/2022: Presented a poster about Bayesian optimization at <a href="https://iamcs.tamu.edu/conference-on-advances-in-data-science-theory-methods-and-computation/"><b><font color="black">TRIPODS annual Data Science conference, 2022</font></b></a>.</li>
+                  <li>07/2022: Presented a poster about sparse training acceleration at <a href="https://www.sparseneural.net/home"><b><font color="black">SNN Workshop 2022</font></b></a>.</li>
+                  <li>05/2022: Happy to join <a href="https://www.apple.com/careers/us/machine-learning-and-ai.html"><b><font color="black">Video Engineering team at Apple</font></b></a> as a machine learning researcher intern.</li>
+                  <li>02/2022: Invited to serve as a external conference reviewer for <a href="https://kdd.org/kdd2022/cfpResearch.html">KDD'22</a>.</li>
+                  <li>02/2022: Invited to serve as a conference reviewer for <a href="https://icml.cc/Conferences/2022/CallForPapers">ICML'22</a>.</li>
+                  <li>12/2021: One paper about <a href="https://www.nature.com/articles/s41524-021-00662-x"><b><font color="black">Bayesian optimization</font></b></a> was accepted to <a href="https://www.nature.com/npjcompumats/">Nature Computational Materials</a>!</li>
+                  <li>05/2021: Happy to join <a href="https://corporate.jd.com/"><b><font color="black">Search team at JD.COM American</font></b></a> as a research intern.</li>
+                  <li>04/2021: Invited to give a talk at STAT 21019063: Data Science in Action in Renmin University of China.</li>
+                  <li>07/2020: One paper about <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0236860"><b><font color="black">Bayesian learning in sciences</font></b></a> was accepted to <a href="https://journals.plos.org/plosone/">PloS one</a>.</li>
+                </ul>
+              </div>
+            </td>
+          </tr>
         </table>
-    </body>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle"> 
+              <heading id="Work"><b>Work Experiences</b></heading>       
+            </td>
+          </tr>
+        </tbody></table>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>  
+
+
+          <ol>
+            <font size="3">
+              <li>
+                <b>Video Engineering team, Apple</b>
+                <br>ML Researcher Intern; Manager: Hui Chao; Maojing Fu (May -- Aug 2023)
+              </li>
+              <br>
+
+              <li>
+                <b>Video Engineering team, Apple</b>
+                <br>ML Researcher Intern; Manager: Andrew Bai; Fang-Yu Lin (May -- Aug 2022)
+                <br> <i>Project: image quality assessment & improvement and image denoising pipeline.</i> 
+              </li>
+              <br>
+
+              <li>
+                <b>Search team, JD.COM American.</b>
+                <br>Research Intern; Manager: Yun Xiao; Xi Xiong (May -- Jul 2021)
+                <br> <i>Project: cold start problems in recommendation system using cross-domain and group information.</i> 
+              </li>
+              <br>
+
+              <li>
+                <b>Department of Data Modeling, Percent.</b>
+                <br>Algorithm Engineer Intern; Manager: Taiyun Wei (Feb -- Apr 2019)
+                <br> <i>Researched on attention architecture in machine translation and natural language processing.</i> 
+                <br> <i>Project: building machine translation system that can adapt to multiple domains and languages.</i> 
+              </li>
+              <br>
+
+          </ol>
+
+        </tbody></table>
+
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle"> 
+              <heading id="Publications"><b>Publications</b></heading>       
+            </td>
+          </tr>
+        </tbody></table>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>  
+
+
+          <ol>
+            <font size="3">
+              <li>
+                <papertitle>Calibrating the Rigged Lottery: Making All Tickets Reliable</papertitle>
+                <br><b>Bowen Lei</b>, Ruqi Zhang, Dongkuan Xu, Bani K. Mallick.
+                <br> <i>ICLR 2023</i> (<a href="https://openreview.net/forum?id=KdwnGErdT6">PDF</a> / <a href="https://github.com/StevenBoys/CigL">Code</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Bayesian Optimization with Adaptive Surrogate Models for Automated Experimental Design</papertitle>
+                <br><b>Bowen Lei</b>, Tanner Quinn Kirk, Anirban Bhattacharya, Debdeep Pati, <br>Xiaoning Qian, Raymundo Arroyave, Bani K. Mallick.
+                <br> <em><b>Nature</b></em> <i>Computational Materials</i> (<a href="https://www.nature.com/articles/s41524-021-00662-x.pdf?origin=ppub">PDF</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Accelerating dataset distillation via model augmentation</papertitle>
+                <br>Lei Zhang, Jie Zhang, <b>Bowen Lei</b>, Subhabrata Mukherjee, Xiang Pan, Bo Zhao, Caiwen Ding, <br />Yao Li, Dongkuan Xu.
+                <br> <i>CVPR 2023</i> (<a href="https://arxiv.org/pdf/2212.06152.pdf">PDF</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Rethinking Data Distillation: Do Not Overlook Calibration</papertitle>
+                <br>Dongyao Zhu, <b>Bowen Lei</b>, Jie Zhang, Yanbo Fang, Yiqun Xie, Ruqi Zhang, Dongkuan Xu.
+                <br> <i>ICCV 2023</i> (<a href="https://stevenboys.github.io/">to appear</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Towards Reliable Rare Category Analysis on Graphs via Individual Calibration</papertitle>
+                <br>Longfeng Wu, <b>Bowen Lei</b>, Dongkuan Xu, Dawei Zhou.
+                <br> <i>KDD 2023</i> (<a href="https://stevenboys.github.io/">to appear</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Dynamic Sparse Training via Balancing the Exploration-Exploitation Trade-off</papertitle>
+                <br>Shaoyi Huang, <b>Bowen Lei</b>, Dongkuan Xu, Hongwu Peng, Mimi Xie, Caiwen Ding.
+                <br> <i>DAC 2023</i> (<a href="https://arxiv.org/pdf/2211.16667.pdf">PDF</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Neurogenesis Dynamics-inspired Spiking Neural Network Training Acceleration</papertitle>
+                <br>Shaoyi Huang, Haowen Fang, Kaleel Mahmood, <b>Bowen Lei</b>, Nuo Xu, Bin Lei, Yue Sun, Dongkuan Xu, <br />Wujie Wen and Caiwen Ding.
+                <br> <i>DAC 2023</i> (<a href="https://stevenboys.github.io/">to appear</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Efficient Informed Proposals for Discrete Distributions via Newton’s Series Approximation</papertitle>
+                <br>Yue Xiang, Dongyao Zhu, <b>Bowen Lei</b>, Dongkuan Xu, Ruqi Zhang.
+                <br> <i>AISTATS 2023</i> (<a href="https://proceedings.mlr.press/v206/xiang23a/xiang23a.pdf">PDF</a>/ <a href="https://github.com/DongyaoZhu/Newton-Proposal-for-Discrete-Sampling">Code</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Estimation of COVID-19 spread curves integrating global data and borrowing information</papertitle>
+                <br>Lee, Se Yoon, <b>Bowen Lei</b>, and Bani K. Mallick.
+                <br> <i>PloS one</i> (<a href="https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0236860&type=printable">PDF</a> / <a href="https://github.com/StevenBoys/BHRM">Code</a>)
+              </li>
+              <br>
+
+          </ol>
+
+        </tbody></table>
+
+
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle"> 
+              <heading id="Submitted"><b>Submitted Papers</b></heading>       
+            </td>
+          </tr>
+        </tbody></table>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20"><tbody>  
+
+
+          <ol>
+            <font size="3">
+              <li>
+                <papertitle>Reliable and Efficient Out-of-distribution Detection</papertitle>
+                <br><b>Bowen Lei</b>, Dongkuan Xu, Ruqi Zhang, Bani K. Mallick.
+                <br> <i>Submitted in 2023</i> (<a href="https://stevenboys.github.io/">to appear</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>Accelerating and Stabilizing Sparse Training</papertitle>
+                <br><b>Bowen Lei</b>, Dongkuan Xu, Ruqi Zhang, Shuren He, Bani K. Mallick.
+                <br> <i>Submitted in 2023</i> (<a href="https://arxiv.org/pdf/2301.03573.pdf">PDF</a>)
+              </li>
+              <br>
+
+              <li>
+                <papertitle>ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models</papertitle>
+                <br>Binfeng Xu, Zhiyuan Peng, <b>Bowen Lei</b>, Subhabrata Mukherjee, Yuchen Liu, Dongkuan Xu.
+                <br> <i>Submitted in 2023</i> (<a href="https://arxiv.org/pdf/2305.18323.pdf">PDF</a>)
+              </li>
+              <br>
+
+          </ol>
+
+        </tbody></table>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle">
+              <heading id="Services"><b>Professional Services</b></heading>
+
+          <ul>
+            <li>
+              <b>Conference Reviewer:</b>
+                <ul>
+                  <li>
+                    ICML'22
+                  </li>
+                  <li>
+                    KDD'22
+                  </li>
+                  <li>
+                    DCAA'23
+                  </li>
+                </ul>
+            </li>
+          </ul>
+
+        </table>
+
+
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle">
+              <heading id="Teaching"><b>Teaching Experiences</b></heading>
+
+            <ul>
+              <li>
+                <b>Teaching Assistant at Texas A&M University</b>
+
+                    <ul>
+                    <li><p>
+                    STAT 605 - Advanced Statistical Computation, Fall 2022<br>
+                    Instructor: <a href="https://web.stat.tamu.edu/~debdeep/Home.html">Prof. Pati</a> &nbsp&nbsp <!-- <br> -->
+                    </p>
+
+                    <li><p>
+                      STAT 641, Methods of Statistics, Spring 2022<br>
+                      Instructor: <a href="https://scholar.google.com/citations?user=78IJQtoAAAAJ&hl=en">Prof. Ghosh</a> &nbsp&nbsp <!-- <br> -->
+                    </p>
+
+                    <li><p>
+                      STAT 657, Advanced Programming Using SAS, Spring 2021<br>
+                      Instructor: <a href="https://www.coursicle.com/tamu/courses/STAT/657/">Prof. Kincheloe</a> &nbsp&nbsp <!-- <br> -->
+                    </p>          
+
+                    <li><p>
+                      STAT 645, Applied Biostatistics, Fall 2020<br>
+                      Instructor: <a href="https://web.stat.tamu.edu/~debdeep/Home.html">Prof. Sinha</a> &nbsp&nbsp <!-- <br> -->
+                    </p>
+
+                    </ul>
+
+              </li>
+            </ul>
+
+            </td>
+          </tr>
+        </table>
+
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle">
+              <heading id="Talks"><b>Talks</b></heading>
+
+              <ul>
+                <li><p>
+                Test Accuracy is Not All You Need: Less Cost & More Reliability<br>
+                Colloquium, Apr. 2023.<br>
+                Machine Learning and Natural Language Processing Community.
+                </p>
+
+                <li><p>
+                Test Accuracy is Not All You Need: Less Cost & More Reliability<br>
+                Cloud Lecture, Apr. 2023.<br>
+                Capital of Statistics.
+                </p>
+
+                <li><p>
+                Efficient and Reliable Sparse Training<br>
+                CSC 791&591: Advanced Topics in Efficient Deep Learning, Nov. 2022.<br>
+                NC State University.
+                </p>
+
+                <li><p>
+                Machine Learning in COVID-19 and Epidemiology<br>
+                STAT 21019063: Data Science in Action, Apr. 2021.<br>
+                Renmin University of China.
+                </p>            
+
+              </ul>
+
+            </td>
+          </tr>
+        </table>
+
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle">
+              <heading id="Honors"><b>Honors and Awards</b></heading>
+
+              <ul>
+                <li>
+                  <b>Bachelor of Science (B.S.)</b>
+                    <ul>
+                      <li>
+                        First Prize, Student Scholarship for Excellent Academic Performance (top 2 ), 2017
+                      </li>
+                      <li>
+                        Grand Prize in the 19th "Innovation Cup" Academic Research Competition (top 1\%), 2017
+                      </li>
+                      <li>
+                        First Prize, University Extracurricular Academic and Technology Competition (top 0.1\%), 2017
+                      </li>
+                      <li>
+                        First Prize, Fei Xiaotong Scholarship for Excellent Academic Performance (top 2), 2016
+                      </li>
+                    </ul>
+                </li>
+              </ul>
+            </td>
+          </tr>
+        </table>   
+        
+        
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle">
+              <heading id="Extracurricular"><b>Extracurricular Activities</b></heading>
+  
+              <ul>
+                <li>Assistant editor of Capital of Statistics, 2017-Present<br>
+                <li>Member and editor of CluBear, 2017-2019<br>
+                <li>Organizer and volunteer of the China R Conference, 2017-2019<br>
+                <li>Statistical consultant of Visualization and Visual Analytics Group in Peking University, 2018<br>
+                <li>Minister of Young Volunteers Association of the Department of Statistics, 2016-2017<br>
+              </ul>
+  
+            </td>
+          </tr>
+        </table>        
+
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td width="100%" valign="middle">
+              <heading id="Misc"><b>Misc</b></heading>
+        
+              <ul>
+        
+                <li><p>
+                Basketball:
+                </p>
+        
+                <img alt="BowenLei" src="images/basket1.png"  width="300" height="210" />  
+                <img alt="BowenLei" src="images/basket2.png"  width="300" height="210" /> 
+        
+                <li><p>
+                Travel:
+                </p>   
+                
+                <img alt="BowenLei" src="images/travel1.png"  width="300" height="210" />  
+                <img alt="BowenLei" src="images/travel4.png"  width="300" height="210"/>  <br />
+                <img alt="BowenLei" src="images/travel2.png"  width="300" height="210" />  
+                <img alt="BowenLei" src="images/travel3.png"  width="300" height="210" />  
+        
+                <li><p>
+                Archery:
+                </p>  
+
+                <img alt="BowenLei" src="images/archery1.png"  width="300" height="360" />  
+                <img alt="BowenLei" src="images/archery2.png"  width="300" height="360" /> 
+        
+              </ul>
+        
+            </td>
+          </tr>
+        </table>
+
+
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+          <tr>
+            <td style="padding:0px">
+              <br><hr width=80%>
+              <p style="text-align:right;font-size:small;">
+                *Last updated on 10/31/2022*
+                <br>
+                <a href="https://jonbarron.info/">This guy makes a nice webpage</a>
+              </p>
+            </td>
+          </tr>
+        </tbody></table>
+
+					
+      </td>
+    </tr>
+  </table>
+</body>
+
 </html>
+
+
+

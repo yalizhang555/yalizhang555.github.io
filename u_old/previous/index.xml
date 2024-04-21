@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bowen Lei</title>
+    <link>https://stevenboys.github.io/</link>
+    <description>Recent content on Bowen Lei</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Sun, 02 Oct 2016 22:55:05 -0400</lastBuildDate><atom:link href="https://stevenboys.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://stevenboys.github.io/about/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/about/</guid>
+      <description>Bowen Lei is a Ph.D. candidate in the Department of Statistics at Texas A&amp;amp;M University and honored to be advised by Bani K. Mallick. Before joining Texas A&amp;amp;M, he obtained a bachelor&amp;rsquo;s degree in Statistics at Renmin University of China and also minored in Mathematics and Economic Statistics. His research focuses on efficient and reliable deep learning and Bayesian statistics, as well as their scientific and engineering applications in problems arising from computer vision, natural language processing, recommendation system, material science, physics, etc.</description>
+    </item>
+    
+    <item>
+      <title>Education</title>
+      <link>https://stevenboys.github.io/education/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/education/</guid>
+      <description>Ph.D. in Statistics, Texas A&amp;amp;M University, Aug 2019 - May 2024 (Expected).
+ Advisor: Prof. Bani K. Mallick Overall GPA: 3.89/4    B.S. in Statistics, Renmin University of China, Sep 2015 - Jun 2019.
+ Graduated with the 2nd highest class rank out of 35 students Overall GPA: 3.87/4 Minors in Mathematics and Economic Statistics    Visiting student, Biostatistics Dept., Yale University, Oct 2018 - Dec 2018.</description>
+    </item>
+    
+    <item>
+      <title>Research</title>
+      <link>https://stevenboys.github.io/research/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/research/</guid>
+      <description>Research Interests  Efficient Deep Learning: Sparse Training, Pruning, Data Distillation, Few-shot Learning Reliable Deep Learning: Confidence Calibration, Robustness, Out-of-distribution Detection Domain: Computater Vision, Natural Language Processing, Recommendation Systems Scientific Applications: Material Science, Physics, Epidemiology, Biology  Publication  Bowen Lei, Tanner Quinn Kirk, Anirban Bhattacharya, Debdeep Pati, Xiaoning Qian, Raymundo Arroyave, Bani K. Mallick. &amp;ldquo;Bayesian Optimization with Adaptive Surrogate Models for Automated Experimental Design&amp;rdquo;, npj Comput Mater - Nature 7, 194 (2021).</description>
+    </item>
+    
+    <item>
+      <title>Working</title>
+      <link>https://stevenboys.github.io/working/</link>
+      <pubDate>Sun, 02 Oct 2016 22:55:05 -0400</pubDate>
+      
+      <guid>https://stevenboys.github.io/working/</guid>
+      <description>Machine Learning Researcher Intern (May 2022 &amp;ndash; Aug 2022)
+ Videa engineering team in Apple. Researched on image quality improvement and image denoising.    Research Intern (May 2021 &amp;ndash; July 2021)
+ Search team in JD.COM American. Researched on cold start problems in recommendation system using cross-domain and group information.    Graduate Research/Teaching Assistant (Aug 2019 &amp;ndash; Present)
+ Department of Statistics, Texas A&amp;amp;M University.</description>
+    </item>
+    
+  </channel>
+</rss>
